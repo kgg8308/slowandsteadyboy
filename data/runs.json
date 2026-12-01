@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:56:41.099Z",
+ "updated": "2026-12-01T02:16:12.345Z",
  "lastWeek": {
   "from": "2026-11-23",
   "to": "2026-11-29",
@@ -66,15 +66,15 @@
    "date": "2026-11-30",
    "km": 6.4,
    "runs": 1,
-   "today": true,
+   "today": false,
    "future": false
   },
   {
    "date": "2026-12-01",
    "km": 0,
    "runs": 0,
-   "today": false,
-   "future": true
+   "today": true,
+   "future": false
   },
   {
    "date": "2026-12-02",
@@ -151,9 +151,9 @@
   }
  ],
  "month": {
-  "key": "2026-11",
-  "km": 68.7,
-  "runs": 12
+  "key": "2026-12",
+  "km": 0,
+  "runs": 0
  },
  "year": {
   "key": "2026",
@@ -165,11 +165,6 @@
   "km": 21.32
  },
  "monthly": [
-  {
-   "month": "2025-12",
-   "km": 70.8,
-   "runs": 13
-  },
   {
    "month": "2026-01",
    "km": 44.2,
@@ -224,6 +219,11 @@
    "month": "2026-11",
    "km": 68.7,
    "runs": 12
+  },
+  {
+   "month": "2026-12",
+   "km": 0,
+   "runs": 0
   }
  ],
  "recent": [
