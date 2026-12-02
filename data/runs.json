@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:34:03.992Z",
+ "updated": "2026-12-02T16:12:54.128Z",
  "lastWeek": {
   "from": "2026-11-23",
   "to": "2026-11-29",
@@ -80,15 +80,15 @@
    "date": "2026-12-02",
    "km": 0,
    "runs": 0,
-   "today": true,
+   "today": false,
    "future": false
   },
   {
    "date": "2026-12-03",
    "km": 0,
    "runs": 0,
-   "today": false,
-   "future": true
+   "today": true,
+   "future": false
   },
   {
    "date": "2026-12-04",
